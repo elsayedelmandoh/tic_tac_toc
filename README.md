@@ -37,12 +37,6 @@ This project involves building a Tic Tac Toe game where players enter their move
 
 Contributions are welcome! If you have suggestions, improvements, or additional content to contribute, feel free to open issues, submit pull requests, or provide feedback. 
 
-[![GitHub watchers](https://img.shields.io/github/watchers/elsayedelmandoh/tic_tac_toc.svg?style=social&label=Watch)](https://GitHub.com/elsayedelmandoh/tic_tac_toc/watchers/?WT.mc_id=academic-105485-koreyst)
-[![GitHub forks](https://img.shields.io/github/forks/elsayedelmandoh/tic_tac_toc.svg?style=social&label=Fork)](https://GitHub.com/elsayedelmandoh/tic_tac_toc/network/?WT.mc_id=academic-105485-koreyst)
-[![GitHub stars](https://img.shields.io/github/stars/elsayedelmandoh/tic_tac_toc.svg?style=social&label=Star)](https://GitHub.com/elsayedelmandoh/tic_tac_toc/stargazers/?WT.mc_id=academic-105485-koreyst)
-
 ## Author
 
-developed by
-
-* elsayed elmandoh - nlp/llm engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
+Elsayed Elmandoh, AI Engineer, [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
